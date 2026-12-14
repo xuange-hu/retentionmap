@@ -1,0 +1,8 @@
+{
+  "policies": [
+    {"system":"web","data_type":"customer","retention_days":365,"legal_hold":false},
+    {"system":"analytics","data_type":"customer","retention_days":3650,"legal_hold":false},
+    {"system":"backup","data_type":"customer","retention_days":0,"legal_hold":true},
+    {"system":"web","data_type":"session","retention_days":30,"legal_hold":false}
+  ]
+}
