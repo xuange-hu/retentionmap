@@ -6,20 +6,24 @@
 
 ```bash
 cd retentionmap
-python -m pip install -e .
+python -m pip install "retentionmap @ git+https://github.com/xuange-hu/retentionmap@v1"
 python -m retentionmap --policies config/policies.json
 python -m retentionmap --policies config/policies.json --format json
 python -m retentionmap --policies config/policies.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 retentionmap report
   scanned   : 4
-  findings  : 4
-  [critical  ] RM001 policies.json:1 conflicting retention across systems
-             evidence: data_type=customer spread=3285d systems=[web,analytics,backup]
+  findings  : 3
+  [critical] RM001 policies.json:1 conflicting retention across systems
+             evidence: data_type=customer spread=3650d systems=['analytics', 'backup', 'web']
+  [high    ] RM003 policies.json:3 legal hold with immediate deletion
+             evidence: system=backup data_type=customer legal_hold=true retention=0
+  [medium  ] RM004 policies.json:4 data type missing in some systems
+             evidence: data_type=session missing_systems=['analytics', 'backup']
 ```
 
 ## 规则表
