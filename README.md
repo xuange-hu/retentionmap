@@ -1,5 +1,8 @@
 # retentionmap
 
+
+[![ci](https://github.com/xuange-hu/retentionmap/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/retentionmap/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/retentionmap/releases/tag/v1)
+
 **同一类客户数据在 Web 只存 1 年、在备份系统却存 10 年。retentionmap 做跨系统留存对账,找出策略断层与法律保留矛盾。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
